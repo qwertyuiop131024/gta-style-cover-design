@@ -75,14 +75,14 @@
 ```
 gta-style-cover-design/
 ├── SKILL.md                    # 核心玩法规则：玩法描述、触发条件、输入输出、执行步骤、模型调用、视觉规范、效果约束、异常处理
-├── README.md                  # 本文件：玩法介绍及使用说明
 ├── assets/                     # 参考图及素材：基准封面、角色母版、配色字效样例、样例成图
 │   └── 素材存放说明.md
-├── references/                 # 详细规则及案例
+├── references/                # 详细规则及案例
 │   ├── design-spec.md          # 四模块拆解维度、写实摄影骨架、HUD 体系、HEX 配色板、字效与版式参数、角色身份清单、伤情隔离规则
 │   └── prompt-template.md      # 输入采集表、三类生产线终版模板、占位符对照、回填示例、自检清单
-└── scripts/                    # 执行脚本（按需）
-    └── sample_colors.py        # 关键区域聚类取色，输出中位 HEX 与 HSV（纯 PIL）
+├── scripts/                    # 执行脚本（按需）
+│   └── sample_colors.py        # 关键区域聚类取色，输出中位 HEX 与 HSV（纯 PIL）
+└── README.md                   # 本文件：玩法介绍及使用说明
 ```
 
 ## 五、依赖配置
